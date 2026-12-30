@@ -64,8 +64,26 @@
             color: var(--accent);
             font-family: "Courier New", Courier, monospace;
             font-size: 1rem;
-            margin-bottom: 24px;
+            margin-bottom: 20px;
             font-weight: bold;
+        }
+        .notice-box {
+            background: rgba(239, 68, 68, 0.12);
+            border: 1px solid rgba(239, 68, 68, 0.55);
+            border-left: 4px solid var(--danger);
+            border-radius: 4px;
+            padding: 14px 16px;
+            margin-bottom: 22px;
+            font-size: 0.96rem;
+            color: #fecaca;
+        }
+        .notice-box strong {
+            display: block;
+            color: #fca5a5;
+            font-family: "Courier New", Courier, monospace;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 4px;
         }
         .intro {
             font-size: 1.05rem;
@@ -175,8 +193,13 @@
     <h1>20 let už stačilo</h1>
     <div class="subtitle">Rozkaz k opuštění ústavu po dvacetiletém trestu</div>
 
+    <div class="notice-box">
+        <strong>Opravný přípis k doručení (moje chyba)</strong>
+        Pokud ti pozvánka padá do ruky až teď, omlouvám se – ukázalo se, že jsem blbec na hromadné zprávy na WhatsAppu a poslal jsem to nedoručitelně (dostala to jen část lidí). Posílám opožděně a správně, tak snad to ještě stihneš.
+    </div>
+
     <p class="intro">
-        Dvacet let za katrem uteklo jako voda. Nastal čas odevzdat klíče, svléknout uniformu a oslavit, že jsem se z toho nezbláznil – nebo aspoň ne úplně. Zvu současné i bývalé spolupachatele, se kterými jsem měl tu čest sloužit na poslední rozlučku. 
+        Dvacet let za katrem uteklo jako voda. Nastal čas odevzdat klíče, svléknout uniformu a oslavit, že jsem se z toho nezbláznil – nebo aspoň ne úplně. Zvu současné i bývalé spolupachatele, se kterými jsem měl tu čest sloužit na poslední rozlučku.
     </p>
 
     <div class="info-grid">
@@ -191,7 +214,7 @@
         </div>
         <div class="info-item">
             <strong>Ústrojová kázeň</strong>
-            <span>Civil. Služební ponožky povoleny .</span>
+            <span>Civil. Služební ponožky povoleny.</span>
         </div>
     </div>
 
@@ -199,7 +222,7 @@
         <h2>Ústavní řád pro tento večer:</h2>
         <ul>
             <li><strong>Vycházky:</strong> Povoleny bez omezení, návrat na cely se nekontroluje.</li>
-            <li><strong>Strava a tekutiny:</strong> Základní dávky jídla a pití zajištěny, o pitný režim bude postaráno</li>
+            <li><strong>Strava a tekutiny:</strong> Základní dávky jídla a pití zajištěny, o pitný režim bude postaráno.</li>
             <li><strong>Osobní prohlídka:</strong> U vstupu se neprovádí, zakázané předměty a dobrá nálada jsou výslovně vítány.</li>
             <li><strong>Podmíněné propuštění:</strong> Účast je dobrovolná, ale neomluvená absence se trestá přísným pohledem při příštím setkání.</li>
         </ul>
@@ -207,11 +230,11 @@
 
     <div class="rsvp-box">
         <h2>Nástupní hlášení (Potvrzení účasti)</h2>
-        <p>Abych věděl, kolik porcí a sudů objednat, zaklikni prosím do <strong>konce roku 2026</strong>, jestli dorazíš.</p>
-        
+        <p>Abych věděl, kolik porcí a sudů objednat, zaklikni prosím co nejdřív (původní uzávěrka konce roku 2026 už je na hraně), jestli dorazíš.</p>
+
         <!-- ZDE MŮŽEŠ VLOŽIT ODKAZ NEBO IFRAME Z GOOGLE FORMULÁŘE -->
-        <a href="https://forms.gle/98jkNeZ8u3vvtt456" target="_blank" class="btn">Potvrdit účast / Omluvit se</a>
-        
+        <a href="https://forms.gle/98jkNeZ8u3vvtt456" target="_blank" rel="noopener" class="btn">Potvrdit účast / Omluvit se</a>
+
         <!-- POKUD CHCEŠ FORMULÁŘ PŘÍMO V STRÁNCE, SMAŽ TLAČÍTKO VÝŠE A VLOŽ SEM <iframe ...> Z GOOGLE FORMULÁŘŮ -->
     </div>
 
